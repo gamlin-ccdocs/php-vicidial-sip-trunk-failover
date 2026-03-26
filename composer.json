@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-sip-trunk-failover",
+    "description": "VICIdial SIP Trunk Failover and Redundancy: Complete Setup Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "sip",
+        "trunk",
+        "failover"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-sip-trunk-failover/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialSipTrunkFailover\\": "src/"
+        }
+    }
+}
